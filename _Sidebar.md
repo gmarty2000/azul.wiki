@@ -1,1 +1,1 @@
-<Sidebar>
+> TODO: To edit the sidebar
