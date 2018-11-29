@@ -1,13 +1,10 @@
 # borsa.js
 ### Costanti
-> **Nome**:&emsp;_N_TIPI_PIASTRELLE_\
-  **Valore**:&emsp;5<br>
-
-> **Nome**:&emsp;_N_PIASTRELLE_PER_TIPO_\
-  **Valore**:&emsp;20<br>
-
-> **Nome**:&emsp;_N_PIASTRELLE_PER_ESPOSITORE_\
-  **Valore**:&emsp;4<br>
+|Nome|Tipo|Valore|
+|:---:|:---:|:---:|
+|_N_TIPI_PIASTRELLE_|Number|5|
+|_N_PIASTRELLE_PER_TIPO_|Number|20|
+|_N_PIASTRELLE_PER_ESPOSITORE_|Number|4|
 
 ### Funzioni
 > **Nome**:&emsp;&emsp;&emsp;&nbsp;_caricaBorsa(void):&emsp;&emsp;&ensp;&nbsp;void_\
